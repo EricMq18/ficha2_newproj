@@ -7,6 +7,7 @@ adicionada algumas linhas no ficheiro file3.txt
 este commit tem o objetivo de atualizar o file3.txt
 este exercicio esta englobado no ambito da ficha 1 de git
 
+<<<<<<< HEAD
 <h2>Bebidas</h2>
 
 <ul>
@@ -14,3 +15,6 @@ este exercicio esta englobado no ambito da ficha 1 de git
 	<li>Tea</li>
 	<li>Milk</li>
 </ul>
+=======
+Fiz uma alteracao
+>>>>>>> NovaFeature
