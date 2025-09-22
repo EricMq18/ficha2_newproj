@@ -1,1 +1,6 @@
 este é o exemplo de um ficheiro de texto file3
+
+
+
+adicionada algumas linhas no ficheiro file3.txt
+
