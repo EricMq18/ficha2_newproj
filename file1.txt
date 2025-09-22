@@ -5,4 +5,4 @@ exemplo de um ficheiro texto file1
 
 1
 
-
+fiz uma alteração
