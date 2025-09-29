@@ -7,4 +7,4 @@ adicionada algumas linhas no ficheiro file3.txt
 este commit tem o objetivo de atualizar o file3.txt
 este exercicio esta englobado no ambito da ficha 1 de git
 
-Fiz uma alteracao
+Fiz uma alteracao no file3.txt
